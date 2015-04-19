@@ -8,7 +8,7 @@
 * Create player page in web interface
 
 ##Intermediate:
-* Clean up btclient.py that things a mess
+* Clean up btclient.py that thing's a mess
 * Do docstrings
 * Implement logger
 * Make the web interface look pretty
