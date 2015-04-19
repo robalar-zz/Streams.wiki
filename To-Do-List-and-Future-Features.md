@@ -1,7 +1,7 @@
 # To-Do:
 
 ##Urgent:
-* Finish torrent class and implement
+* ~~Finish torrent class and implement~~DONE
 * ~~Implement providers system~~ DONE
 * Fix 'broken pipe' error in btclient
 * Get http stream working in btclient
