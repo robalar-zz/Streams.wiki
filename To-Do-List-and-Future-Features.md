@@ -1,22 +1,19 @@
 # To-Do:
 
 ##Urgent:
-* ~~Finish torrent class and implement~~DONE
-* ~~Implement providers system~~ DONE
-* Fix 'broken pipe' error in btclient
-* Get http stream working in btclient
-* Create player page in web interface
+- [ ] Finish torrent class and implement
+- [ ] Implement providers system
+- [ ] Create GUI
+- [ ] Project restructure
 
 ##Intermediate:
-* Clean up btclient.py that thing's a mess
-* Do docstrings
-* Implement logger
-* Make the web interface look pretty
+- [ ] Clean up btclient.py that thing's a mess
+- [ ] Do docstrings
+- [ ] Implement logger
 
 ##Minor:
-* Clean up entire code base, that shit nasty
-* Find a way to kill tor on server restart (convenience)
+- [ ] Find a way to kill tor on server restart (convenience)
 
 #Future features:
-* Music and tv (bt network, ka torrents)?
-* Android app?
+- [ ] Music and tv (bt network, ka torrents)?
+- [ ] Android app?
