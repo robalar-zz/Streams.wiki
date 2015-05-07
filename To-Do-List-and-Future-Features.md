@@ -1,8 +1,8 @@
 # To-Do:
 
 ##Urgent:
-- [ ] Finish torrent class and implement
-- [ ] Implement providers system
+- [x] Finish torrent class and implement
+- [x] Implement providers system
 - [ ] Create GUI
 - [ ] Project restructure
 
