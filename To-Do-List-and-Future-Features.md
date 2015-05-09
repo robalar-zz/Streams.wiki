@@ -12,7 +12,6 @@
 - [ ] Implement logger
 
 ##Minor:
-- [ ] Find a way to kill tor on server restart (convenience)
 
 #Future features:
 - [ ] Music and tv (bt network, ka torrents)?
