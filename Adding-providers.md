@@ -30,4 +30,7 @@ A provider is very flexible, however a few requirements must be for-filled. Apar
 
 Other than this you can fill the file with as many other functions, variables or classes as you like. Keep in mind how much adding in terms of impact on speed of search.
 
+## Pull requests
+If you think you have written a high-quality, reliable provider that should be included in streams submit a pull request and ill give it a look. Also make sure you write a test for it!
+
 *This system was inspired by sickbeard's searching logic*
