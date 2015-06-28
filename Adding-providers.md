@@ -29,3 +29,5 @@ A provider is very flexible, however a few requirements must be for-filled. Apar
 4. It must override the `do_search` function in `GenericProvider`, otherwise it is pretty useless!
 
 Other than this you can fill the file with as many other functions, variables or classes as you like. Keep in mind how much adding in terms of impact on speed of search.
+
+*This system was inspired by sickbeard's searching logic*
